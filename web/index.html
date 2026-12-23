@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>BenchReset — workbench inventory check</title>
+<style>
+ body{font-family:system-ui,sans-serif;margin:24px;background:#14161a;color:#e8e8e8}
+ h1{font-size:22px} .row{display:flex;gap:16px;flex-wrap:wrap}
+ .card{background:#1e2128;border:1px solid #333;border-radius:10px;padding:14px}
+ img{width:460px;max-width:92vw;border-radius:6px}
+ select,button{background:#2a2f3a;color:#e8e8e8;border:1px solid #444;
+   border-radius:6px;padding:7px 12px;margin-right:8px;cursor:pointer}
+ table{border-collapse:collapse} td,th{padding:5px 10px;border-bottom:1px solid #333;text-align:left}
+ .matched{color:#7dd87d}.missing{color:#ff7d7d}.extra{color:#ffb84d}
+ .misplaced{color:#ffd24d}.uncertain{color:#c792ea}
+ .badge{font-weight:700}.note{color:#9aa3b2;font-size:13px}
+</style></head><body>
+<h1>BenchReset <span class="note">— is the bench reset? VisionPsy2 sees, code diffs, you confirm.</span></h1>
+<p><label>Scene: <select id="scene"></select></label>
+<button id="exportJson">Export JSON</button>
+<button id="exportCsv">Export CSV</button>
+<span id="status" class="note"></span></p>
+<div class="row">
+ <div class="card"><h3>Reference</h3><img src="/scenes/reference.png" alt="reference bench"></div>
+ <div class="card"><h3>Current</h3><img id="currentImg" alt="current bench"></div>
+ <div class="card"><h3>Model inventory</h3><div id="inventory"></div>
+   <p class="note" id="rawAnswer"></p></div>
+ <div class="card"><h3>Diff report</h3><div id="report"></div>
+   <div id="corrections"></div></div>
+</div>
+<script>
+let state=null, corrections=[];
+const $=id=>document.getElementById(id);
+async function loadScenes(){
+  const d=await (await fetch('/api/scenes')).json();
+  $('scene').innerHTML=Object.keys(d.scenes).filter(s=>s!=='reference')
+    .map(s=>`<option value="${s}">${s}</option>`).join('');
+  $('scene').value='difficult_occluded_blurry';
+  analyze();
+}
+async function analyze(){
+  corrections=[];
+  const scene=$('scene').value;
+  $('currentImg').src='/scenes/'+scene+'.png';
+  state=await (await fetch('/api/analyze?scene='+scene)).json();
+  $('status').textContent='adapter: '+state.inventory.model;
+  $('inventory').innerHTML='<table><tr><th>Tool</th><th>Zone</th><th>Conf.</th></tr>'+
+    state.inventory.items.map(i=>`<tr><td>${i.name}</td><td>${i.zone}</td><td>${i.confidence}</td></tr>`).join('')+'</table>';
+  $('rawAnswer').textContent='Model said: "'+state.inventory.raw_answer+'"';
+  renderReport(state.report);
+}
+function renderReport(r){
+  const line=(e,cls,label)=>`<tr><td class="${cls} badge">${label}</td><td>${e.name}</td>
+    <td>${e.zone}${e.expected_zone?' (expected '+e.expected_zone+')':''}</td></tr>`;
+  let html='<table>'+r.matched.map(e=>line(e,'matched','✓ matched')).join('')
+    +r.missing.map(e=>line(e,'missing','✗ missing')).join('')
+    +r.extra.map(e=>line(e,'extra','+ extra')).join('')
+    +r.misplaced.map(e=>line(e,'misplaced','⇄ misplaced')).join('')
+    +r.uncertain.map(e=>line(e,'uncertain','? uncertain')).join('')+'</table>';
+  html+=`<p class="badge">${r.ok?'Bench is reset ✓':'Bench needs attention'}</p>`;
+  $('report').innerHTML=html;
+  const needs=[...r.missing.map(e=>({...e,acts:[['confirm_present','It is there'],['confirm_absent','Really gone']]})),
+               ...r.uncertain.map(e=>({...e,acts:[['confirm_present','Confirm present'],['confirm_absent','Not there']]})),
+               ...r.misplaced.map(e=>({...e,acts:[['confirm_zone','Accept new zone']]})),
+               ...r.extra.map(e=>({...e,acts:[['confirm_absent','Remove it']]}))];
+  const renames=(r.rename_suggestions||[]).map(s=>
+    `<p class="uncertain">? ${s.question} `+
+    `<button onclick="correct('${s.missing_name}','confirm_rename','${s.seen_name}')">Yes, same tool</button></p>`).join('');
+  $('corrections').innerHTML=(needs.length||renames)?'<h4>Confirm / correct</h4>'+renames+needs.map(e=>
+    `<p>${e.name}: `+e.acts.map(([a,label])=>
+      `<button onclick="correct('${e.name}','${a}')">${label}</button>`).join('')+'</p>').join('')
+    :'<p class="note">No corrections needed.</p>';
+}
+async function correct(name,action,seenName){
+  corrections.push(seenName?{name,action,seen_name:seenName}:{name,action});
+  const d=await (await fetch('/api/correct',{method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({report:state.report,corrections})})).json();
+  state.final=d.final; renderReport(d.final);
+}
+function download(name,text,type){const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();}
+$('exportJson').onclick=()=>download('benchreset-result.json',
+  JSON.stringify({scene:state.scene,inventory:state.inventory,
+    report:state.final||state.report,corrections},null,2),'application/json');
+$('exportCsv').onclick=()=>{const r=state.final||state.report;
+  const rows=[['status','name','zone','expected_zone']];
+  for(const k of['matched','missing','extra','misplaced','uncertain'])
+    for(const e of r[k])rows.push([k,e.name,e.zone,e.expected_zone||'']);
+  download('benchreset-result.csv',rows.map(x=>x.join(',')).join('\n'),'text/csv');};
+$('scene').onchange=analyze;
+loadScenes();
+</script></body></html>
