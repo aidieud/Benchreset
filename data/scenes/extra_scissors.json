@@ -1,0 +1,34 @@
+{
+  "scene": "extra_scissors",
+  "note": "Scissors added next to screwdriver. Expect: 1 extra.",
+  "items": [
+    {
+      "name": "screwdriver",
+      "zone": "top-left"
+    },
+    {
+      "name": "hammer",
+      "zone": "top-center"
+    },
+    {
+      "name": "wrench",
+      "zone": "top-right"
+    },
+    {
+      "name": "pliers",
+      "zone": "bottom-left"
+    },
+    {
+      "name": "tape measure",
+      "zone": "bottom-center"
+    },
+    {
+      "name": "multimeter",
+      "zone": "bottom-right"
+    },
+    {
+      "name": "scissors",
+      "zone": "top-left"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "scene": "missing_screwdriver",
+  "note": "Screwdriver gone. Expect: 1 missing.",
+  "items": [
+    {
+      "name": "hammer",
+      "zone": "top-center"
+    },
+    {
+      "name": "wrench",
+      "zone": "top-right"
+    },
+    {
+      "name": "pliers",
+      "zone": "bottom-left"
+    },
+    {
+      "name": "tape measure",
+      "zone": "bottom-center"
+    },
+    {
+      "name": "multimeter",
+      "zone": "bottom-right"
+    }
+  ]
+}

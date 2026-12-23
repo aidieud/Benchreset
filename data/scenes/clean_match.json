@@ -1,0 +1,30 @@
+{
+  "scene": "clean_match",
+  "note": "Same tools, small position jitter. Expect: all matched.",
+  "items": [
+    {
+      "name": "screwdriver",
+      "zone": "top-left"
+    },
+    {
+      "name": "hammer",
+      "zone": "top-center"
+    },
+    {
+      "name": "wrench",
+      "zone": "top-right"
+    },
+    {
+      "name": "pliers",
+      "zone": "bottom-left"
+    },
+    {
+      "name": "tape measure",
+      "zone": "bottom-center"
+    },
+    {
+      "name": "multimeter",
+      "zone": "bottom-right"
+    }
+  ]
+}
