@@ -1,0 +1,195 @@
+{
+  "seed": 42,
+  "catalog": [
+    "screwdriver",
+    "hammer",
+    "wrench",
+    "pliers",
+    "tape measure",
+    "utility knife",
+    "multimeter",
+    "scissors"
+  ],
+  "scenes": {
+    "reference": {
+      "scene": "reference",
+      "note": "Reference bench, 6 tools.",
+      "items": [
+        {
+          "name": "screwdriver",
+          "zone": "top-left"
+        },
+        {
+          "name": "hammer",
+          "zone": "top-center"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-right"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        }
+      ]
+    },
+    "clean_match": {
+      "scene": "clean_match",
+      "note": "Same tools, small position jitter. Expect: all matched.",
+      "items": [
+        {
+          "name": "screwdriver",
+          "zone": "top-left"
+        },
+        {
+          "name": "hammer",
+          "zone": "top-center"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-right"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        }
+      ]
+    },
+    "missing_screwdriver": {
+      "scene": "missing_screwdriver",
+      "note": "Screwdriver gone. Expect: 1 missing.",
+      "items": [
+        {
+          "name": "hammer",
+          "zone": "top-center"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-right"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        }
+      ]
+    },
+    "extra_scissors": {
+      "scene": "extra_scissors",
+      "note": "Scissors added next to screwdriver. Expect: 1 extra.",
+      "items": [
+        {
+          "name": "screwdriver",
+          "zone": "top-left"
+        },
+        {
+          "name": "hammer",
+          "zone": "top-center"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-right"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        },
+        {
+          "name": "scissors",
+          "zone": "top-left"
+        }
+      ]
+    },
+    "misplaced_swap": {
+      "scene": "misplaced_swap",
+      "note": "Hammer and wrench swapped zones. Expect: 2 misplaced.",
+      "items": [
+        {
+          "name": "screwdriver",
+          "zone": "top-left"
+        },
+        {
+          "name": "hammer",
+          "zone": "top-right"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-center"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        }
+      ]
+    },
+    "difficult_occluded_blurry": {
+      "scene": "difficult_occluded_blurry",
+      "note": "Difficult case: pliers half-covered by a shop cloth, image blurry and dark. Expect: pliers hard to see.",
+      "items": [
+        {
+          "name": "screwdriver",
+          "zone": "top-left"
+        },
+        {
+          "name": "hammer",
+          "zone": "top-center"
+        },
+        {
+          "name": "wrench",
+          "zone": "top-right"
+        },
+        {
+          "name": "pliers",
+          "zone": "bottom-left"
+        },
+        {
+          "name": "tape measure",
+          "zone": "bottom-center"
+        },
+        {
+          "name": "multimeter",
+          "zone": "bottom-right"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2423 @@
+{
+  "v1": {
+    "source": "data/results_real.json",
+    "salvaged": false,
+    "scenes": [
+      {
+        "scene": "reference",
+        "latency_ms": 26903.1,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "predicted": {
+          "ok": true,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [],
+          "extra": [],
+          "uncertain": [],
+          "summary": {
+            "matched": 6,
+            "misplaced": 0,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 0
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "clean_match",
+        "latency_ms": 24066.7,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "key",
+              "zone": "top-right",
+              "confidence": 0.8,
+              "status": "extra"
+            },
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.8,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.0,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 2,
+            "extra": 2,
+            "uncertain": 1
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "missing_screwdriver",
+        "latency_ms": 22588.9,
+        "strict_items": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.9
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "items_used": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.9
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.9,
+              "status": "matched"
+            },
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.9,
+              "status": "matched"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.9,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [],
+          "summary": {
+            "matched": 4,
+            "misplaced": 0,
+            "missing": 2,
+            "extra": 1,
+            "uncertain": 0
+          }
+        },
+        "truth_summary": {
+          "matched": 5,
+          "misplaced": 0,
+          "missing": 1,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "extra_scissors",
+        "latency_ms": 24105.7,
+        "strict_items": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.9
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.9
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "items_used": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.9
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.9
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.9,
+              "status": "matched"
+            },
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.9,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "key",
+              "zone": "top-right",
+              "confidence": 0.9,
+              "status": "extra"
+            },
+            {
+              "name": "scissors",
+              "zone": "top-left",
+              "confidence": 0.9,
+              "status": "extra"
+            },
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.8,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 3,
+            "extra": 3,
+            "uncertain": 0
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "misplaced_swap",
+        "latency_ms": 24077.4,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.7
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.7
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [
+            {
+              "name": "hammer",
+              "zone": "top-right",
+              "expected_zone": "top-center",
+              "confidence": 0.8,
+              "status": "misplaced"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-center",
+              "expected_zone": "top-right",
+              "confidence": 0.7,
+              "status": "misplaced"
+            }
+          ],
+          "missing": [],
+          "extra": [],
+          "uncertain": [],
+          "summary": {
+            "matched": 4,
+            "misplaced": 2,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 0
+          }
+        },
+        "truth_summary": {
+          "matched": 4,
+          "misplaced": 2,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "difficult_occluded_blurry",
+        "latency_ms": 24132.6,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.0
+          },
+          {
+            "name": "blue object",
+            "zone": "bottom-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.0
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.0
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.0
+          },
+          {
+            "name": "blue object",
+            "zone": "bottom-left",
+            "confidence": 0.0
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.0
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.0
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "blue object",
+              "zone": "bottom-left",
+              "confidence": 0.0,
+              "status": "extra"
+            },
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.0,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.0,
+              "status": "uncertain"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.0,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.0,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 1,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 0,
+            "uncertain": 5
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      }
+    ],
+    "metrics": {
+      "missing": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.125,
+        "recall": 1.0
+      },
+      "extra": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "misplaced": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "item_accuracy": {
+      "correct": 23,
+      "total": 30,
+      "rate": 0.767
+    },
+    "latency_ms": {
+      "mean": 24312.4,
+      "min": 22588.9,
+      "max": 26903.1
+    }
+  },
+  "v2_salvaged": {
+    "source": "data/results_real_v2.json",
+    "salvaged": true,
+    "scenes": [
+      {
+        "scene": "reference",
+        "latency_ms": 26163.9,
+        "strict_items": [],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.85,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 3
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "clean_match",
+        "latency_ms": 23094.5,
+        "strict_items": [],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.85,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "utility knife",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "extra"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 4
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "missing_screwdriver",
+        "latency_ms": 20632.1,
+        "strict_items": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.6
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.4
+          }
+        ],
+        "items_used": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.6
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.4
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.4,
+              "status": "uncertain"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.6,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 1,
+            "misplaced": 0,
+            "missing": 2,
+            "extra": 1,
+            "uncertain": 3
+          }
+        },
+        "truth_summary": {
+          "matched": 5,
+          "misplaced": 0,
+          "missing": 1,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "extra_scissors",
+        "latency_ms": 21754.7,
+        "strict_items": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.8
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "top-left",
+              "confidence": 0.8,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 1,
+            "uncertain": 2
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "misplaced_swap",
+        "latency_ms": 23406.3,
+        "strict_items": [],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [
+            {
+              "name": "hammer",
+              "zone": "top-right",
+              "expected_zone": "top-center",
+              "confidence": 0.8,
+              "status": "misplaced"
+            }
+          ],
+          "missing": [],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-center",
+              "expected_zone": "top-right",
+              "confidence": 0.3,
+              "status": "misplaced"
+            }
+          ],
+          "summary": {
+            "matched": 2,
+            "misplaced": 1,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 3
+          }
+        },
+        "truth_summary": {
+          "matched": 4,
+          "misplaced": 2,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "difficult_occluded_blurry",
+        "latency_ms": 21749.7,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "utility knife",
+              "zone": "bottom-left",
+              "confidence": 0.3,
+              "status": "extra"
+            }
+          ],
+          "summary": {
+            "matched": 2,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 0,
+            "uncertain": 4
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      }
+    ],
+    "metrics": {
+      "missing": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.25,
+        "recall": 1.0
+      },
+      "extra": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "misplaced": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5
+      }
+    },
+    "item_accuracy": {
+      "correct": 27,
+      "total": 30,
+      "rate": 0.9
+    },
+    "latency_ms": {
+      "mean": 22800.2,
+      "min": 20632.1,
+      "max": 26163.9
+    }
+  },
+  "v3": {
+    "source": "data/results_real_v3.json",
+    "salvaged": false,
+    "scenes": [
+      {
+        "scene": "reference",
+        "latency_ms": 25387.7,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.85,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "status": "missing"
+            }
+          ],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "utility knife",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "extra"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 0,
+            "uncertain": 3
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "clean_match",
+        "latency_ms": 24344.4,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.85
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.85,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.8,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "utility knife",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "extra"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 0,
+            "extra": 1,
+            "uncertain": 4
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "missing_screwdriver",
+        "latency_ms": 20432.8,
+        "strict_items": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.6
+          }
+        ],
+        "items_used": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.6
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "status": "missing"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.6,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 2,
+            "misplaced": 0,
+            "missing": 3,
+            "extra": 1,
+            "uncertain": 1
+          }
+        },
+        "truth_summary": {
+          "matched": 5,
+          "misplaced": 0,
+          "missing": 1,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "extra_scissors",
+        "latency_ms": 21806.2,
+        "strict_items": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.85
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.75
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.85
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.75
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.75,
+              "status": "matched"
+            },
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [
+            {
+              "name": "scissors",
+              "zone": "top-left",
+              "confidence": 0.85,
+              "status": "extra"
+            }
+          ],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 3,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 1,
+            "uncertain": 2
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 1,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "misplaced_swap",
+        "latency_ms": 22488.3,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.7
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "confidence": 0.7,
+              "status": "matched"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.7,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [
+            {
+              "name": "hammer",
+              "zone": "top-right",
+              "expected_zone": "top-center",
+              "confidence": 0.8,
+              "status": "misplaced"
+            }
+          ],
+          "missing": [],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-center",
+              "expected_zone": "top-right",
+              "confidence": 0.3,
+              "status": "misplaced"
+            }
+          ],
+          "summary": {
+            "matched": 2,
+            "misplaced": 1,
+            "missing": 0,
+            "extra": 0,
+            "uncertain": 3
+          }
+        },
+        "truth_summary": {
+          "matched": 4,
+          "misplaced": 2,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      {
+        "scene": "difficult_occluded_blurry",
+        "latency_ms": 22007.8,
+        "strict_items": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "items_used": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.3
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.3
+          },
+          {
+            "name": "utility knife",
+            "zone": "bottom-left",
+            "confidence": 0.3
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.3
+          }
+        ],
+        "predicted": {
+          "ok": false,
+          "matched": [
+            {
+              "name": "hammer",
+              "zone": "top-center",
+              "confidence": 0.8,
+              "status": "matched"
+            }
+          ],
+          "misplaced": [],
+          "missing": [
+            {
+              "name": "pliers",
+              "zone": "bottom-left",
+              "status": "missing"
+            }
+          ],
+          "extra": [],
+          "uncertain": [
+            {
+              "name": "multimeter",
+              "zone": "bottom-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "screwdriver",
+              "zone": "top-left",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "tape measure",
+              "zone": "bottom-center",
+              "confidence": 0.3,
+              "status": "uncertain"
+            },
+            {
+              "name": "utility knife",
+              "zone": "bottom-left",
+              "confidence": 0.3,
+              "status": "extra"
+            },
+            {
+              "name": "wrench",
+              "zone": "top-right",
+              "confidence": 0.3,
+              "status": "uncertain"
+            }
+          ],
+          "summary": {
+            "matched": 1,
+            "misplaced": 0,
+            "missing": 1,
+            "extra": 0,
+            "uncertain": 5
+          }
+        },
+        "truth_summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      }
+    ],
+    "metrics": {
+      "missing": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "extra": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.333,
+        "recall": 1.0
+      },
+      "misplaced": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5
+      }
+    },
+    "item_accuracy": {
+      "correct": 26,
+      "total": 30,
+      "rate": 0.867
+    },
+    "latency_ms": {
+      "mean": 22744.5,
+      "min": 20432.8,
+      "max": 25387.7
+    }
+  }
+}

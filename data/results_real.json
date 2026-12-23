@@ -1,0 +1,225 @@
+{
+  "reference": {
+    "image": "reference.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 26903.1,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.7},\n    {\"name\": \"pliers\", \"zone\": \"bottom-left\", \"confidence\": 0.7},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+    "items": [
+      {
+        "name": "screwdriver",
+        "zone": "top-left",
+        "confidence": 0.8
+      },
+      {
+        "name": "hammer",
+        "zone": "top-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "wrench",
+        "zone": "top-right",
+        "confidence": 0.7
+      },
+      {
+        "name": "pliers",
+        "zone": "bottom-left",
+        "confidence": 0.7
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "clean_match": {
+    "image": "clean_match.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 24066.7,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.0},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"key\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.8},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+    "items": [
+      {
+        "name": "screwdriver",
+        "zone": "top-left",
+        "confidence": 0.0
+      },
+      {
+        "name": "hammer",
+        "zone": "top-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "key",
+        "zone": "top-right",
+        "confidence": 0.8
+      },
+      {
+        "name": "scissors",
+        "zone": "bottom-left",
+        "confidence": 0.8
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "missing_screwdriver": {
+    "image": "missing_screwdriver.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 22588.9,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.9},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.9},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.9},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+    "items": [
+      {
+        "name": "hammer",
+        "zone": "top-center",
+        "confidence": 0.9
+      },
+      {
+        "name": "wrench",
+        "zone": "top-right",
+        "confidence": 0.8
+      },
+      {
+        "name": "scissors",
+        "zone": "bottom-left",
+        "confidence": 0.9
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.9
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "extra_scissors": {
+    "image": "extra_scissors.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 24105.7,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"scissors\", \"zone\": \"top-left\", \"confidence\": 0.9},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.9},\n    {\"name\": \"key\", \"zone\": \"top-right\", \"confidence\": 0.9},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.9},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+    "items": [
+      {
+        "name": "scissors",
+        "zone": "top-left",
+        "confidence": 0.9
+      },
+      {
+        "name": "scissors",
+        "zone": "bottom-left",
+        "confidence": 0.8
+      },
+      {
+        "name": "hammer",
+        "zone": "top-center",
+        "confidence": 0.9
+      },
+      {
+        "name": "key",
+        "zone": "top-right",
+        "confidence": 0.9
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.9
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "misplaced_swap": {
+    "image": "misplaced_swap.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 24077.4,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-center\", \"confidence\": 0.7},\n    {\"name\": \"pliers\", \"zone\": \"bottom-left\", \"confidence\": 0.7},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.7}\n  ]\n}",
+    "items": [
+      {
+        "name": "screwdriver",
+        "zone": "top-left",
+        "confidence": 0.8
+      },
+      {
+        "name": "hammer",
+        "zone": "top-right",
+        "confidence": 0.8
+      },
+      {
+        "name": "wrench",
+        "zone": "top-center",
+        "confidence": 0.7
+      },
+      {
+        "name": "pliers",
+        "zone": "bottom-left",
+        "confidence": 0.7
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.7
+      }
+    ]
+  },
+  "difficult_occluded_blurry": {
+    "image": "difficult_occluded_blurry.png",
+    "model": "qvac/VisionPsy2-850M",
+    "latency_ms": 24132.6,
+    "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.0},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.0},\n    {\"name\": \"blue object\", \"zone\": \"bottom-left\", \"confidence\": 0.0},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.0},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.0}\n  ]\n}",
+    "items": [
+      {
+        "name": "screwdriver",
+        "zone": "top-left",
+        "confidence": 0.0
+      },
+      {
+        "name": "hammer",
+        "zone": "top-center",
+        "confidence": 0.8
+      },
+      {
+        "name": "wrench",
+        "zone": "top-right",
+        "confidence": 0.0
+      },
+      {
+        "name": "blue object",
+        "zone": "bottom-left",
+        "confidence": 0.0
+      },
+      {
+        "name": "tape measure",
+        "zone": "bottom-center",
+        "confidence": 0.0
+      },
+      {
+        "name": "multimeter",
+        "zone": "bottom-right",
+        "confidence": 0.0
+      }
+    ]
+  }
+}

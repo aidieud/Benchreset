@@ -1,0 +1,544 @@
+{
+  "source": "data/results_real.json",
+  "scenes": [
+    {
+      "scene": "reference",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 26903.1,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.7},\n    {\"name\": \"pliers\", \"zone\": \"bottom-left\", \"confidence\": 0.7},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+      "predicted": {
+        "ok": true,
+        "matched": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7,
+            "status": "matched"
+          },
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.7,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [],
+        "missing": [],
+        "extra": [],
+        "uncertain": [],
+        "summary": {
+          "matched": 6,
+          "misplaced": 0,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      "truth_summary": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      }
+    },
+    {
+      "scene": "clean_match",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 24066.7,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.0},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"key\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.8},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+      "predicted": {
+        "ok": false,
+        "matched": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [],
+        "missing": [
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "status": "missing"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "status": "missing"
+          }
+        ],
+        "extra": [
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.8,
+            "status": "extra"
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8,
+            "status": "extra"
+          }
+        ],
+        "uncertain": [
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0,
+            "status": "uncertain"
+          }
+        ],
+        "summary": {
+          "matched": 3,
+          "misplaced": 0,
+          "missing": 2,
+          "extra": 2,
+          "uncertain": 1
+        }
+      },
+      "truth_summary": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "missing_screwdriver",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 22588.9,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.9},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.9},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.9},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+      "predicted": {
+        "ok": false,
+        "matched": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9,
+            "status": "matched"
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9,
+            "status": "matched"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.8,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [],
+        "missing": [
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "status": "missing"
+          },
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "status": "missing"
+          }
+        ],
+        "extra": [
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.9,
+            "status": "extra"
+          }
+        ],
+        "uncertain": [],
+        "summary": {
+          "matched": 4,
+          "misplaced": 0,
+          "missing": 2,
+          "extra": 1,
+          "uncertain": 0
+        }
+      },
+      "truth_summary": {
+        "matched": 5,
+        "misplaced": 0,
+        "missing": 1,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "extra_scissors",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 24105.7,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"scissors\", \"zone\": \"top-left\", \"confidence\": 0.9},\n    {\"name\": \"scissors\", \"zone\": \"bottom-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.9},\n    {\"name\": \"key\", \"zone\": \"top-right\", \"confidence\": 0.9},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.9},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.8}\n  ]\n}",
+      "predicted": {
+        "ok": false,
+        "matched": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.9,
+            "status": "matched"
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.9,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [],
+        "missing": [
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "status": "missing"
+          },
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "status": "missing"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "status": "missing"
+          }
+        ],
+        "extra": [
+          {
+            "name": "key",
+            "zone": "top-right",
+            "confidence": 0.9,
+            "status": "extra"
+          },
+          {
+            "name": "scissors",
+            "zone": "top-left",
+            "confidence": 0.9,
+            "status": "extra"
+          },
+          {
+            "name": "scissors",
+            "zone": "bottom-left",
+            "confidence": 0.8,
+            "status": "extra"
+          }
+        ],
+        "uncertain": [],
+        "summary": {
+          "matched": 3,
+          "misplaced": 0,
+          "missing": 3,
+          "extra": 3,
+          "uncertain": 0
+        }
+      },
+      "truth_summary": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 1,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "misplaced_swap",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 24077.4,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.8},\n    {\"name\": \"hammer\", \"zone\": \"top-right\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-center\", \"confidence\": 0.7},\n    {\"name\": \"pliers\", \"zone\": \"bottom-left\", \"confidence\": 0.7},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.8},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.7}\n  ]\n}",
+      "predicted": {
+        "ok": false,
+        "matched": [
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.7,
+            "status": "matched"
+          },
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "confidence": 0.7,
+            "status": "matched"
+          },
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.8,
+            "status": "matched"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.8,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [
+          {
+            "name": "hammer",
+            "zone": "top-right",
+            "expected_zone": "top-center",
+            "confidence": 0.8,
+            "status": "misplaced"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-center",
+            "expected_zone": "top-right",
+            "confidence": 0.7,
+            "status": "misplaced"
+          }
+        ],
+        "missing": [],
+        "extra": [],
+        "uncertain": [],
+        "summary": {
+          "matched": 4,
+          "misplaced": 2,
+          "missing": 0,
+          "extra": 0,
+          "uncertain": 0
+        }
+      },
+      "truth_summary": {
+        "matched": 4,
+        "misplaced": 2,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "difficult_occluded_blurry",
+      "model": "qvac/VisionPsy2-850M",
+      "latency_ms": 24132.6,
+      "raw_answer": "{\n  \"items\": [\n    {\"name\": \"screwdriver\", \"zone\": \"top-left\", \"confidence\": 0.0},\n    {\"name\": \"hammer\", \"zone\": \"top-center\", \"confidence\": 0.8},\n    {\"name\": \"wrench\", \"zone\": \"top-right\", \"confidence\": 0.0},\n    {\"name\": \"blue object\", \"zone\": \"bottom-left\", \"confidence\": 0.0},\n    {\"name\": \"tape measure\", \"zone\": \"bottom-center\", \"confidence\": 0.0},\n    {\"name\": \"multimeter\", \"zone\": \"bottom-right\", \"confidence\": 0.0}\n  ]\n}",
+      "predicted": {
+        "ok": false,
+        "matched": [
+          {
+            "name": "hammer",
+            "zone": "top-center",
+            "confidence": 0.8,
+            "status": "matched"
+          }
+        ],
+        "misplaced": [],
+        "missing": [
+          {
+            "name": "pliers",
+            "zone": "bottom-left",
+            "status": "missing"
+          }
+        ],
+        "extra": [],
+        "uncertain": [
+          {
+            "name": "blue object",
+            "zone": "bottom-left",
+            "confidence": 0.0,
+            "status": "extra"
+          },
+          {
+            "name": "multimeter",
+            "zone": "bottom-right",
+            "confidence": 0.0,
+            "status": "uncertain"
+          },
+          {
+            "name": "screwdriver",
+            "zone": "top-left",
+            "confidence": 0.0,
+            "status": "uncertain"
+          },
+          {
+            "name": "tape measure",
+            "zone": "bottom-center",
+            "confidence": 0.0,
+            "status": "uncertain"
+          },
+          {
+            "name": "wrench",
+            "zone": "top-right",
+            "confidence": 0.0,
+            "status": "uncertain"
+          }
+        ],
+        "summary": {
+          "matched": 1,
+          "misplaced": 0,
+          "missing": 1,
+          "extra": 0,
+          "uncertain": 5
+        }
+      },
+      "truth_summary": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  ],
+  "metrics": {
+    "missing": {
+      "tp": 1,
+      "fp": 7,
+      "fn": 0,
+      "precision": 0.125,
+      "recall": 1.0
+    },
+    "extra": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.2,
+      "recall": 1.0
+    },
+    "misplaced": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "latency_ms": {
+    "mean": 24312.4,
+    "min": 22588.9,
+    "max": 26903.1
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "adapter": "mock-recorded",
+  "scenes": [
+    {
+      "scene": "clean_match",
+      "model": "mock-recorded",
+      "raw_answer": "Six tools visible, one per zone.",
+      "predicted": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "truth": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "missing_screwdriver",
+      "model": "mock-recorded",
+      "raw_answer": "Top-left zone is empty; five tools visible.",
+      "predicted": {
+        "matched": 5,
+        "misplaced": 0,
+        "missing": 1,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "truth": {
+        "matched": 5,
+        "misplaced": 0,
+        "missing": 1,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "extra_scissors",
+      "model": "mock-recorded",
+      "raw_answer": "Screwdriver and scissors share the top-left zone; seven tools.",
+      "predicted": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 1,
+        "uncertain": 0
+      },
+      "truth": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 1,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "misplaced_swap",
+      "model": "mock-recorded",
+      "raw_answer": "Hammer is top-right, wrench is top-center.",
+      "predicted": {
+        "matched": 4,
+        "misplaced": 2,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "truth": {
+        "matched": 4,
+        "misplaced": 2,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "scene": "difficult_occluded_blurry",
+      "model": "mock-recorded",
+      "raw_answer": "Image is blurry and dark; a cloth covers the bottom-left. I see five tools; something may be under the cloth.",
+      "predicted": {
+        "matched": 4,
+        "misplaced": 0,
+        "missing": 1,
+        "extra": 0,
+        "uncertain": 1
+      },
+      "truth": {
+        "matched": 6,
+        "misplaced": 0,
+        "missing": 0,
+        "extra": 0,
+        "uncertain": 0
+      },
+      "missing": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "extra": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "misplaced": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  ],
+  "metrics": {
+    "missing": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0
+    },
+    "extra": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "misplaced": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  }
+}
