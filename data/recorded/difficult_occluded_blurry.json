@@ -1,0 +1,31 @@
+{
+  "model": "mock-recorded",
+  "raw_answer": "Image is blurry and dark; a cloth covers the bottom-left. I see five tools; something may be under the cloth.",
+  "items": [
+    {
+      "name": "screwdriver",
+      "zone": "top-left",
+      "confidence": 0.81
+    },
+    {
+      "name": "hammer",
+      "zone": "top-center",
+      "confidence": 0.81
+    },
+    {
+      "name": "wrench",
+      "zone": "top-right",
+      "confidence": 0.81
+    },
+    {
+      "name": "tape measure",
+      "zone": "bottom-center",
+      "confidence": 0.81
+    },
+    {
+      "name": "multimeter",
+      "zone": "bottom-right",
+      "confidence": 0.52
+    }
+  ]
+}

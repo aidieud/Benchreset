@@ -1,0 +1,31 @@
+{
+  "model": "mock-recorded",
+  "raw_answer": "Top-left zone is empty; five tools visible.",
+  "items": [
+    {
+      "name": "hammer",
+      "zone": "top-center",
+      "confidence": 0.93
+    },
+    {
+      "name": "wrench",
+      "zone": "top-right",
+      "confidence": 0.93
+    },
+    {
+      "name": "pliers",
+      "zone": "bottom-left",
+      "confidence": 0.93
+    },
+    {
+      "name": "tape measure",
+      "zone": "bottom-center",
+      "confidence": 0.93
+    },
+    {
+      "name": "multimeter",
+      "zone": "bottom-right",
+      "confidence": 0.93
+    }
+  ]
+}
