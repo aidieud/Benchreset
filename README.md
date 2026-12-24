@@ -113,3 +113,14 @@ latency per image and report it.
   shows original answer vs corrected result.
 - 1:35–2:00 Metrics table + "VisionPsy2 sees, code diffs, you confirm.
   Local and private."
+
+## Real photos
+
+`data/real/` holds four real household photos (reference / missing keys /
+extra lighter / charger occluded by a calendar page) shot 2026-12-24 for the
+demo. VisionPsy2 prompt v3 was run on them on Kaggle T4
+(`data/results_real_photos_v3.json`): reference 6/6 found; missing keys
+reported only at confidence 0.3, routed to user confirmation; occluded
+charger still found (0.75); the out-of-catalog lighter was missed — a stated
+limitation of the closed catalog. Detail in the "Real household photos"
+section of RESULTS.md.

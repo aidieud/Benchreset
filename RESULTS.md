@@ -301,3 +301,36 @@ reproduce with `python3 -m benchreset.evaluate data`.
   rather than reported with low confidence, even when the prompt asks for
   low-confidence listing. A calibrated "something is there" signal would let
   the diff ask instead of accuse.
+
+---
+
+## Real household photos (2026-12-24) — VisionPsy2 prompt v3 run
+
+Four real top-down photos of everyday items on a table, shot by the owner
+for the demo (no personal information visible), in `data/real/`. Run on
+Kaggle Tesla T4, prompt v3, closed catalog of 6 items (pen, scissors, power
+bank, charging cable, charger adapter, keys); raw output in
+`data/results_real_photos_v3.json`, notebook (private):
+https://www.kaggle.com/code/mebmsaviclm/benchreset-visionpsy2-real-photos-v3
+
+| File | Scene | Ground truth | Model result |
+|---|---|---|---|
+| `reference.jpg` | Reference | 6 items present | **6/6 found** (conf 0.75–0.85), 76.4 s |
+| `missing_keys.jpg` | Missing | Keys removed, 5 present | 5 items conf 0.7–0.85; keys still listed but **conf 0.3** → routed to one-tap user confirmation instead of asserted present, 73.6 s |
+| `extra_lighter.jpg` | Extra | Lighter added, 6 present | 6 catalog items found; **lighter missed** — limitation below, 74.2 s |
+| `hard_occluded.jpg` | Hard case | Charger partly covered by a calendar page, 6 present | **6/6 found**, occluded charger conf 0.75, 73.8 s |
+
+What this shows, honestly:
+
+- **Low confidence is the safety valve.** On the missing-keys photo the model
+  did not confidently hallucinate the absent keys: it reported them at
+  confidence 0.3, below BenchReset's confirmation threshold, so the diff asks
+  the user ("keys — still there?") rather than declaring everything present.
+- **Limitation: out-of-catalog extras are missed.** The closed-catalog prompt
+  that keeps naming stable cannot name an item outside the catalog, so the
+  added lighter was not reported. Extra detection currently covers catalog
+  items only; an open-vocabulary second pass is future work.
+- **Occlusion held up here:** the partly covered charger was still found at
+  confidence 0.75.
+- Runtime on T4 was ~74 s/image for these large photos (vs ~22.7 s/image on
+  the smaller synthetic scenes).
